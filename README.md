@@ -196,5 +196,5 @@ This project is for educational purposes.
 
 ## 👨‍💻 Author
 
-**Tirthankar Ghosh**
+**Richa Kumari**
 BTech, NIT Sikkim
